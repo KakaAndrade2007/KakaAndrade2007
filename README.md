@@ -1,5 +1,5 @@
 [README_1.md](https://github.com/user-attachments/files/29941620/README_1.md)
-<h1 align="center">✨ Bem-vindo ao meu mundo 👋</h1>
+<h1 align="center"> Olá </h1>
 
 <p align="center">
 Fullstack Developer | React · Django · Supabase | Setúbal, Portugal
